@@ -1,10 +1,3 @@
-#include <algorithm>
-#include <numeric>
-#include <string>
-#include <vector>
-
-using namespace std;
-
 class DisjointSetUnion {
 public:
     vector<int> parent;
